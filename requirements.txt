@@ -25,4 +25,4 @@ retry-requests==2.0.0
 six==1.17.0
 tzdata==2025.1
 url-normalize==1.4.3
-urllib3==2.3.0
+urllib3==2.6.3
